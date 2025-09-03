@@ -1,0 +1,117 @@
+/* استيراد الخطوط */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap");
+/* متغيرات CSS للألوان */
+:root {
+  --background: #141414;
+  --card-background: #1f1f1f;
+  --button-background: #333333;
+  --accent-color: #c4f82a;
+  --text-primary: #ffffff;
+  --text-secondary: #c4f82a;
+}
+
+/* إعادة تعيين الأنماط الافتراضية */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--background);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: "Inter", sans-serif;
+  line-height: 1.5;
+  color: var(--text-primary);
+}
+
+.container {
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+}
+
+.profile-card {
+  background-color: #1f1f1f;
+  border-radius: 12px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.profile-image {
+  width: 100%;
+  max-width: 150px;
+  margin-bottom: 20px;
+  /* object-fit: cover; */
+  border-radius: 50%;
+}
+
+.profile-info {
+  margin-bottom: 20px;
+}
+
+.name {
+  color: var(--text-primary);
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.location {
+  color: var(--text-secondary);
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.bio {
+  color: var(--text-primary);
+  font-size: 14px;
+  /* line-height: 1.5; */
+}
+
+.social-link {
+  /* display: block; */
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-decoration: none;
+  background-color: var(--button-background);
+  color: var(--text-primary);
+  border-radius: 10px;
+  margin: 10px;
+  padding: 10px;
+  border: 10px;
+}
+
+.social-link:hover {
+    background-color: var(--accent-color);
+    color: var(--background);
+    transform: translateY(-4px);
+}
+
+
+
+
+/* التجاوب مع الأجهزة المحمولة */
+@media (max-width: 480px) {
+    .container {
+        padding: 16px;
+    }
+    
+    .profile-card {
+        padding: 24px;
+    }
+    
+    .profile-image {
+        width: 72px;
+        height: 72px;
+    }
+    
+    .name {
+        font-size: 20px;
+    }
+}
